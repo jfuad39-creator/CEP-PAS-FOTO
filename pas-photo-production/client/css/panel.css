@@ -1,0 +1,9 @@
+/* =====================================================================
+ * client/css/panel.css - berkas gaya pelengkap (legacy).
+ * ---------------------------------------------------------------------
+ * CATATAN: index.html HANYA memuat css/theme.css. File ini dipertahankan
+ * untuk kompatibilitas struktur proyek (lihat README). Seluruh gaya
+ * aktif ada di theme.css. File ini sengaja dikosongkan dari aturan yang
+ * bisa bertabrakan agar tidak ada duplikasi. Kalau ingin memisah lagi
+ * layout ke sini, muat kembali file ini dari index.html.
+ * ===================================================================== */
